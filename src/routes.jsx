@@ -1,16 +1,13 @@
 import { createBrowserRouter, Navigate } from "react-router";
 
-// Auth Components
 import { LoginScreen } from "./components/LoginScreen";
 import { ForgotPasswordScreen } from "./components/ForgotPasswordScreen";
 import { CreateAccountScreen } from "./components/CreateAccountScreen";
 
-// Layout Dashboards
 import { StudentDashboard } from "./components/StudentDashboard";
 import { AdminDashboard } from "./components/AdminDashboard";
 import { FacultyDashboard } from "./components/FacultyDashboard";
 
-// Student Pages
 import { DashboardPage } from "./pages/DashboardPage";
 import { AttendancePage } from "./pages/AttendancePage";
 import { AssignmentsPage } from "./pages/AssignmentsPage";
@@ -21,7 +18,6 @@ import { NoticesPage } from "./pages/NoticesPage";
 import { ProfilePage } from "./pages/ProfilePage";
 import { MessagesPage } from "./pages/MessagesPage";
 
-// Admin Pages
 import { AdminDashboardPage } from "./pages/admin/AdminDashboardPage";
 import { StudentsManagementPage } from "./pages/admin/StudentsManagementPage";
 import { FacultyManagementPage } from "./pages/admin/FacultyManagementPage";
@@ -32,39 +28,25 @@ import { FeesManagementPage } from "./pages/admin/FeesManagementPage";
 import { ReportsPage } from "./pages/admin/ReportsPage";
 import { SettingsPage } from "./pages/admin/SettingsPage";
 
-// Faculty Pages
 import { FacultyDashboardPage } from "./pages/faculty/FacultyDashboardPage";
 import { MyCoursesPage } from "./pages/faculty/MyCoursesPage";
-import { AddCoursePage } from "./pages/faculty/AddCoursePage"; // THE NEW PAGE
 import { AttendanceManagementPage } from "./pages/faculty/AttendanceManagementPage";
 import { AssignmentsGradingPage } from "./pages/faculty/AssignmentsGradingPage";
 import { StudentsPage } from "./pages/faculty/StudentsPage";
-import { TimetablePage  } from "./pages/faculty/TimetablePage";
-import { NoticesPage  } from "./pages/faculty/NoticesPage";
-import { ProfilePage  } from "./pages/faculty/ProfilePage";
+import { TimetablePage as FacultyTimetablePage } from "./pages/faculty/TimetablePage";
+import { NoticesPage as FacultyNoticesPage } from "./pages/faculty/NoticesPage";
+import { ProfilePage as FacultyProfilePage } from "./pages/faculty/ProfilePage";
 
 export const router = createBrowserRouter([
-  {
-    path: "/login",
-    element: <LoginScreen />,
-  },
-  {
-    path: "/forgot-password",
-    element: <ForgotPasswordScreen />,
-  },
-  {
-    path: "/create-account",
-    element: <CreateAccountScreen />,
-  },
-  {
-    path: "/",
-    element: <Navigate to="/login" replace />,
-  },
+  { path: "/login", element: <LoginScreen /> },
+  { path: "/forgot-password", element: <ForgotPasswordScreen /> },
+  { path: "/create-account", element: <CreateAccountScreen /> },
+  { path: "/", element: <Navigate to="/login" replace /> },
   {
     path: "/student",
     element: <StudentDashboard />,
     children: [
-      { index, element: <DashboardPage /> },
+      { index: true, element: <DashboardPage /> },
       { path: "attendance", element: <AttendancePage /> },
       { path: "assignments", element: <AssignmentsPage /> },
       { path: "marks", element: <MarksPage /> },
@@ -79,7 +61,7 @@ export const router = createBrowserRouter([
     path: "/admin",
     element: <AdminDashboard />,
     children: [
-      { index, element: <AdminDashboardPage /> },
+      { index: true, element: <AdminDashboardPage /> },
       { path: "students", element: <StudentsManagementPage /> },
       { path: "faculty", element: <FacultyManagementPage /> },
       { path: "courses", element: <CoursesManagementPage /> },
@@ -94,9 +76,8 @@ export const router = createBrowserRouter([
     path: "/faculty",
     element: <FacultyDashboard />,
     children: [
-      { index, element: <FacultyDashboardPage /> },
+      { index: true, element: <FacultyDashboardPage /> },
       { path: "mycourses", element: <MyCoursesPage /> },
-      { path: "add-course", element: <AddCoursePage /> }, // NEWLY ADDED PATH
       { path: "attendance", element: <AttendanceManagementPage /> },
       { path: "assignments", element: <AssignmentsGradingPage /> },
       { path: "students", element: <StudentsPage /> },
