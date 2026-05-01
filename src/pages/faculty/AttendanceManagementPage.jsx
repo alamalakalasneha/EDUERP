@@ -41,7 +41,7 @@ export function AttendanceManagementPage() {
   const [date, setDate] = useState<Date | undefined>(new Date());
   const [studentAttendance, setStudentAttendance] = useState(students);
 
-  const toggleAttendance = (studentId: number) => {
+  const toggleAttendance = (studentId) => {
     setStudentAttendance(prev =>
       prev.map(student =>
         student.id === studentId ? { ...student, present: !student.present } : student
