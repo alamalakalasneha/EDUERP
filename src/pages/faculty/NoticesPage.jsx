@@ -85,7 +85,7 @@ export function NoticesPage() {
     return matchesSearch && matchesCourse;
   });
 
-  const getPriorityColor = (priority: string) => {
+  const getPriorityColor = (priority) => {
     switch (priority) {
       case "high": return "destructive";
       case "medium": return "secondary";

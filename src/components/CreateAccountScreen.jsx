@@ -20,7 +20,7 @@ export function CreateAccountScreen() {
     department: "",
     password: "",
     confirmPassword: "",
-    agreeTerms: false,
+    agreeTerms,
   });
 
   // Removed TypeScript type annotations for 'key' and 'value'

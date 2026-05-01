@@ -73,7 +73,7 @@ const submissions = [
 
 export function AssignmentsGradingPage() {
   const [selectedCourse, setSelectedCourse] = useState(courses[0].code);
-  const [selectedAssignment, setSelectedAssignment] = useState<number | null>(1);
+  const [selectedAssignment, setSelectedAssignment] = useState(1);
 
   const filteredAssignments = assignments.filter(a => a.course === selectedCourse);
   const currentAssignment = assignments.find(a => a.id === selectedAssignment);

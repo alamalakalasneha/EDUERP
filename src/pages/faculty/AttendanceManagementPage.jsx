@@ -13,7 +13,7 @@ import {
 } from "../../components/ui/select";
 import { 
   UserCheck, 
-  Calendar as CalendarIcon,
+  Calendar ,
   Save,
   Download,
   Users
@@ -38,7 +38,7 @@ const students = [
 
 export function AttendanceManagementPage() {
   const [selectedCourse, setSelectedCourse] = useState(courses[0].code);
-  const [date, setDate] = useState<Date | undefined>(new Date());
+  const [date, setDate] = useState(new Date());
   const [studentAttendance, setStudentAttendance] = useState(students);
 
   const toggleAttendance = (studentId) => {

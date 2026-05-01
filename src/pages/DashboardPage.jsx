@@ -73,7 +73,7 @@ export function DashboardPage() {
               </div>
               <div className="text-sm text-gray-600 font-medium">
                 <p>Semester 5 Fees</p>
-                <p className="text-xs text-gray-400">Due Date: September 15, 2024</p>
+                <p className="text-xs text-gray-400">Due Date, 2024</p>
               </div>
               <Button className="w-full bg-gradient-to-r from-indigo-600 to-teal-600 hover:from-indigo-700 hover:to-teal-700 text-white shadow-sm font-semibold">
                 Pay Now

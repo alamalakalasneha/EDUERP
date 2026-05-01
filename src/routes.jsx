@@ -39,9 +39,9 @@ import { AddCoursePage } from "./pages/faculty/AddCoursePage"; // THE NEW PAGE
 import { AttendanceManagementPage } from "./pages/faculty/AttendanceManagementPage";
 import { AssignmentsGradingPage } from "./pages/faculty/AssignmentsGradingPage";
 import { StudentsPage } from "./pages/faculty/StudentsPage";
-import { TimetablePage as FacultyTimetablePage } from "./pages/faculty/TimetablePage";
-import { NoticesPage as FacultyNoticesPage } from "./pages/faculty/NoticesPage";
-import { ProfilePage as FacultyProfilePage } from "./pages/faculty/ProfilePage";
+import { TimetablePage  } from "./pages/faculty/TimetablePage";
+import { NoticesPage  } from "./pages/faculty/NoticesPage";
+import { ProfilePage  } from "./pages/faculty/ProfilePage";
 
 export const router = createBrowserRouter([
   {
@@ -64,7 +64,7 @@ export const router = createBrowserRouter([
     path: "/student",
     element: <StudentDashboard />,
     children: [
-      { index: true, element: <DashboardPage /> },
+      { index, element: <DashboardPage /> },
       { path: "attendance", element: <AttendancePage /> },
       { path: "assignments", element: <AssignmentsPage /> },
       { path: "marks", element: <MarksPage /> },
@@ -79,7 +79,7 @@ export const router = createBrowserRouter([
     path: "/admin",
     element: <AdminDashboard />,
     children: [
-      { index: true, element: <AdminDashboardPage /> },
+      { index, element: <AdminDashboardPage /> },
       { path: "students", element: <StudentsManagementPage /> },
       { path: "faculty", element: <FacultyManagementPage /> },
       { path: "courses", element: <CoursesManagementPage /> },
@@ -94,7 +94,7 @@ export const router = createBrowserRouter([
     path: "/faculty",
     element: <FacultyDashboard />,
     children: [
-      { index: true, element: <FacultyDashboardPage /> },
+      { index, element: <FacultyDashboardPage /> },
       { path: "mycourses", element: <MyCoursesPage /> },
       { path: "add-course", element: <AddCoursePage /> }, // NEWLY ADDED PATH
       { path: "attendance", element: <AttendanceManagementPage /> },
